@@ -1,0 +1,10 @@
+# Build output
+tictactoe
+*.o
+*.exe
+*.out
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
